@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Tanzania National Parks</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&family=Open+Sans:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .gallery-grid {
+            column-count: 3;
+            column-gap: var(--spacing-md);
+        }
+
+        .gallery-item {
+            break-inside: avoid;
+            margin-bottom: var(--spacing-md);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform var(--transition-fast);
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.05);
+        }
+
+        @media (max-width: 768px) {
+            .gallery-grid {
+                column-count: 2;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .gallery-grid {
+                column-count: 1;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">TANAPA TOURS</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="parks.html">Parks</a></li>
+                <li><a href="gallery.html" class="active">Gallery</a></li>
+                <li><a href="guide.html">Travel Guide</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+    </nav>
+
+    <!-- Header -->
+    <header class="section-padding" style="background-color: var(--color-primary); color: white; text-align: center;">
+        <div class="container">
+            <h1>Safari Gallery</h1>
+            <p>Moments captured in the wild.</p>
+        </div>
+    </header>
+
+    <!-- Gallery Grid -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="gallery-grid">
+                <div class="gallery-item"><img src="assets/serengeti.png" alt="Serengeti"></div>
+                <div class="gallery-item"><img src="assets/kilimanjaro.png" alt="Kilimanjaro"></div>
+                <div class="gallery-item"><img src="assets/ngorongoro.png" alt="Ngorongoro"></div>
+                <div class="gallery-item"><img src="assets/tarangire.png" alt="Tarangire"></div>
+                <div class="gallery-item"><img src="assets/hero-bg.png" alt="Landscape"></div>
+                <!-- Reusing images for demonstration -->
+                <div class="gallery-item"><img src="assets/serengeti.png" alt="Zebra"></div>
+                <div class="gallery-item"><img src="assets/ngorongoro.png" alt="Rhino"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer style="background-color: var(--color-dark); color: white; padding: 40px 0; text-align: center;">
+        <div class="container">
+            <p>&copy; 2026 Tanzania National Parks Tourism.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

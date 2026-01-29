@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Parks - Tanzania National Parks</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&family=Open+Sans:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .parks-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: var(--spacing-lg);
+            margin-top: var(--spacing-xl);
+        }
+
+        .park-card {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform var(--transition-fast);
+        }
+
+        .park-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .park-image {
+            height: 200px;
+            background-color: #ddd;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .park-content {
+            padding: var(--spacing-md);
+        }
+
+        .park-title {
+            font-size: 1.5rem;
+            margin-bottom: var(--spacing-sm);
+            color: var(--color-primary);
+        }
+
+        .park-desc {
+            font-size: 0.9rem;
+            color: #666;
+            margin-bottom: var(--spacing-md);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">TANAPA TOURS</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="parks.html" class="active">Parks</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="guide.html">Travel Guide</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="section-padding" style="background-color: var(--color-primary); color: white; text-align: center;">
+        <div class="container">
+            <h1>Explore Our National Parks</h1>
+            <p>Discover the diverse landscapes and wildlife of Tanzania.</p>
+        </div>
+    </header>
+
+    <!-- Parks Grid -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="parks-grid">
+                <!-- Serengeti -->
+                <div class="park-card">
+                    <div class="park-image" style="background-image: url('assets/serengeti.png');"></div>
+                    <div class="park-content">
+                        <h3 class="park-title">Serengeti National Park</h3>
+                        <p class="park-desc">Famous for the Great Migration and vast endless plains.</p>
+                        <a href="parks/serengeti.html" class="btn">View Details</a>
+                    </div>
+                </div>
+                <!-- Kilimanjaro -->
+                <div class="park-card">
+                    <div class="park-image" style="background-image: url('assets/kilimanjaro.png');"></div>
+                    <div class="park-content">
+                        <h3 class="park-title">Mount Kilimanjaro</h3>
+                        <p class="park-desc">The roof of Africa and the highest free-standing mountain in the world.</p>
+                        <a href="parks/kilimanjaro.html" class="btn">View Details</a>
+                    </div>
+                </div>
+                <!-- Ngorongoro -->
+                <div class="park-card">
+                    <div class="park-image" style="background-image: url('assets/ngorongoro.png');"></div>
+                    <div class="park-content">
+                        <h3 class="park-title">Ngorongoro Crater</h3>
+                        <p class="park-desc">A UNESCO World Heritage site and home to the Big Five.</p>
+                        <a href="parks/ngorongoro.html" class="btn">View Details</a>
+                    </div>
+                </div>
+                <!-- Tarangire -->
+                <div class="park-card">
+                    <div class="park-image" style="background-image: url('assets/tarangire.png');"></div>
+                    <div class="park-content">
+                        <h3 class="park-title">Tarangire National Park</h3>
+                        <p class="park-desc">Known for its large elephant herds and iconic baobab trees.</p>
+                        <a href="parks/tarangire.html" class="btn">View Details</a>
+                    </div>
+                </div>
+                <!-- Lake Manyara -->
+                <div class="park-card">
+                    <div class="park-image" style="background-image: url('assets/main-bg.jpg');"></div>
+                    <!-- Placeholder -->
+                    <div class="park-content">
+                        <h3 class="park-title">Lake Manyara</h3>
+                        <p class="park-desc">Famous for tree-climbing lions and flamingos.</p>
+                        <a href="#" class="btn">View Details</a>
+                    </div>
+                </div>
+                <!-- Ruaha -->
+                <div class="park-card">
+                    <div class="park-image" style="background-image: url('assets/main-bg.jpg');"></div>
+                    <!-- Placeholder -->
+                    <div class="park-content">
+                        <h3 class="park-title">Ruaha National Park</h3>
+                        <p class="park-desc">Tanzania's largest park, offering uncrowded wilderness.</p>
+                        <a href="#" class="btn">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer style="background-color: var(--color-dark); color: white; padding: 40px 0; text-align: center;">
+        <div class="container">
+            <p>&copy; 2026 Tanzania National Parks Tourism. Promoting Conservation & Adventure.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarangire National Park - Tanzania National Parks</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&family=Open+Sans:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .park-hero {
+            height: 60vh;
+            background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url('../assets/tarangire.png');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+
+        .park-hero h1 {
+            font-size: 3rem;
+            color: white;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: var(--spacing-xl);
+        }
+
+        .sidebar {
+            background-color: var(--color-light);
+            padding: var(--spacing-md);
+            border-radius: 8px;
+        }
+
+        .sidebar h3 {
+            border-bottom: 2px solid var(--color-primary);
+            padding-bottom: var(--spacing-sm);
+        }
+
+        .sidebar ul {
+            list-style: none;
+        }
+
+        .sidebar li {
+            margin-bottom: var(--spacing-sm);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="../index.html" class="logo">TANAPA TOURS</a>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../parks.html" class="active">Parks</a></li>
+                <li><a href="../gallery.html">Gallery</a></li>
+                <li><a href="../guide.html">Travel Guide</a></li>
+                <li><a href="../contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Park Hero -->
+    <header class="park-hero">
+        <div class="container">
+            <h1>Tarangire National Park</h1>
+            <p>Land of Giants</p>
+        </div>
+    </header>
+
+    <!-- Content Section -->
+    <section class="section-padding">
+        <div class="container info-grid">
+            <div class="main-content">
+                <h2>Overview</h2>
+                <p>Tarangire National Park is the sixth largest national park in Tanzania. It is famous for its high
+                    density of elephants and baobab trees. The name of the park originates from the Tarangire River that
+                    crosses the park.</p>
+                <br>
+                <h3>Wildlife</h3>
+                <p>The park is famous for its huge herds of elephants. During the dry season, thousands of animals
+                    migrate to the Tarangire National Park from Manyara National Park. Lions, leopards, and cheetahs
+                    also roam the park.</p>
+                <br>
+                <h3>Birdlife</h3>
+                <p>With more than 550 bird species, the park is a haven for bird enthusiasts.</p>
+            </div>
+            <aside class="sidebar">
+                <h3>Quick Facts</h3>
+                <ul>
+                    <li><strong>Location:</strong> Manyara Region</li>
+                    <li><strong>Size:</strong> 2,850 km²</li>
+                    <li><strong>Best Season:</strong> June - October</li>
+                </ul>
+                <br>
+                <h3>Activities</h3>
+                <ul>
+                    <li>Game Viewing</li>
+                    <li>Bird Watching</li>
+                    <li>Guided Walks</li>
+                </ul>
+                <br>
+                <a href="../contact.html" class="btn">Book a Safari</a>
+            </aside>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer style="background-color: var(--color-dark); color: white; padding: 40px 0; text-align: center;">
+        <div class="container">
+            <p>&copy; 2026 Tanzania National Parks Tourism.</p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+
+</html>

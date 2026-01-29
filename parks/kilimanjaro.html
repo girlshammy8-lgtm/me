@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mount Kilimanjaro - Tanzania National Parks</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&family=Open+Sans:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .park-hero {
+            height: 60vh;
+            background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url('../assets/kilimanjaro.png');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+
+        .park-hero h1 {
+            font-size: 3rem;
+            color: white;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: var(--spacing-xl);
+        }
+
+        .sidebar {
+            background-color: var(--color-light);
+            padding: var(--spacing-md);
+            border-radius: 8px;
+        }
+
+        .sidebar h3 {
+            border-bottom: 2px solid var(--color-primary);
+            padding-bottom: var(--spacing-sm);
+        }
+
+        .sidebar ul {
+            list-style: none;
+        }
+
+        .sidebar li {
+            margin-bottom: var(--spacing-sm);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="../index.html" class="logo">TANAPA TOURS</a>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../parks.html" class="active">Parks</a></li>
+                <li><a href="../gallery.html">Gallery</a></li>
+                <li><a href="../guide.html">Travel Guide</a></li>
+                <li><a href="../contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Park Hero -->
+    <header class="park-hero">
+        <div class="container">
+            <h1>Mount Kilimanjaro</h1>
+            <p>The Roof of Africa</p>
+        </div>
+    </header>
+
+    <!-- Content Section -->
+    <section class="section-padding">
+        <div class="container info-grid">
+            <div class="main-content">
+                <h2>Overview</h2>
+                <p>Mount Kilimanjaro is the highest mountain in Africa and the highest single free-standing mountain in
+                    the world: 5,895 metres (19,341 ft) above sea level. It is a dormant volcano with three volcanic
+                    cones: Kibo, Mawenzi, and Shira.</p>
+                <br>
+                <h3>Climbing Routes</h3>
+                <p>There are several routes to climb Kilimanjaro, including: Marangu, Machame, Lemosho, Shira, Rongai,
+                    Northern Circuit, and Umbwe. Each route offers different scenery and difficulty levels.</p>
+                <br>
+                <h3>Best Time to Visit</h3>
+                <p>The best times to climb are during the driest months: January to mid-March and June to October.</p>
+            </div>
+            <aside class="sidebar">
+                <h3>Quick Facts</h3>
+                <ul>
+                    <li><strong>Location:</strong> Northeast Tanzania</li>
+                    <li><strong>Elevation:</strong> 5,895 m</li>
+                    <li><strong>Status:</strong> UNESCO World Heritage Site</li>
+                </ul>
+                <br>
+                <h3>Activities</h3>
+                <ul>
+                    <li>Mountain Climbing</li>
+                    <li>Hiking</li>
+                    <li>Nature Walks</li>
+                </ul>
+                <br>
+                <a href="../contact.html" class="btn">Book a Climb</a>
+            </aside>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer style="background-color: var(--color-dark); color: white; padding: 40px 0; text-align: center;">
+        <div class="container">
+            <p>&copy; 2026 Tanzania National Parks Tourism.</p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+
+</html>
